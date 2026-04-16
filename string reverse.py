@@ -19,4 +19,4 @@ sentence = input("Enter a sentence : ").split()
 after_reverse = list(reversed(sentence))            #! iterator
 print(" ".join(after_reverse))
 
-#! how are you, broooo
+
